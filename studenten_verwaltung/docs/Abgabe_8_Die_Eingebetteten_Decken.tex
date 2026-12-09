@@ -1,0 +1,360 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[ngerman]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+
+\newcommand{\gruppenname}{Die Eingebetteten Decken}
+\newcommand{\gruppennameDatei}{Die\_Eingebetteten\_Decken}
+\newcommand{\abgabedatum}{\today}
+
+% Darstellung für C-Code (inkl. Umlaute in Kommentaren/Strings)
+\lstset{
+  language=C,
+  basicstyle=\ttfamily\small,
+  numbers=left,
+  numberstyle=\tiny\color{gray},
+  stepnumber=1,
+  numbersep=8pt,
+  frame=single,
+  breaklines=true,
+  tabsize=4,
+  captionpos=b,
+  commentstyle=\color{gray},
+  keywordstyle=\bfseries,
+  literate={ä}{{\"a}}1 {ö}{{\"o}}1 {ü}{{\"u}}1 {Ä}{{\"A}}1 {Ö}{{\"O}}1 {Ü}{{\"U}}1 {ß}{{\ss}}1
+}
+
+% Stil für die Programmausgabe (ohne Zeilennummern)
+\lstdefinestyle{ausgabe}{
+  language={},
+  numbers=none,
+  backgroundcolor=\color{black!5},
+  commentstyle=,
+  keywordstyle=
+}
+
+% Stil für CMake-Dateien
+\lstdefinestyle{cmake}{
+  language={},
+  commentstyle=\color{gray},
+  morecomment=[l]{\#}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Aufgabenblatt 8 -- C Programmierung Teil 2}
+\rhead{Gruppe \gruppenname}
+\cfoot{\thepage}
+
+\begin{document}
+\shorthandoff{"}
+
+\begin{titlepage}
+  \centering
+  \vspace*{2cm}
+  \vspace{2cm}
+  {\Huge\bfseries Abgabe Aufgabenblatt 8\par}
+  \vspace{0.5cm}
+  {\LARGE C Programmierung Teil 2\par}
+  \vspace{2cm}
+  {\Large Gruppe: \gruppenname\par}
+  \vspace{1.5cm}
+
+  \begin{tabular}{@{}ll@{}}
+    \toprule
+    \textbf{Name} & \textbf{Matrikelnummer} \\
+    \midrule
+    Yazan Metan & 50213151 \\
+    Joel Nathan Kühme & 50319459 \\
+    \bottomrule
+  \end{tabular}
+
+  \vfill
+  {\large Abgabedatum: \abgabedatum\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% ==============================================================================
+\section{Aufgabe: Studentenverwaltung}
+% ==============================================================================
+
+\subsection{Programmbeschreibung}
+% TODO: Kurze Beschreibung des Gesamtprogramms (Prototyp einer eingebetteten
+% Studentenverwaltung, Display wird über den HAL im Terminal simuliert,
+% Zusammenspiel der Module dlist, hal, student und main).
+TODO: Beschreibung des Gesamtprogramms.
+
+\subsection{Projektstruktur}
+% TODO: Ggf. kurze Erklärung zur Aufteilung in Header (include/) und Quelldateien (src/).
+\begin{lstlisting}[style=ausgabe, caption={Ordner- und Dateistruktur des Projekts}]
+studenten_verwaltung/
+|-- CMakeLists.txt
+|-- include/
+|   |-- dlist/
+|   |   `-- dlist.h
+|   |-- student/
+|   |   `-- student.h
+|   `-- hal/
+|       `-- display_hal.h
+`-- src/
+    |-- dlist/
+    |   `-- dlist.c
+    |-- student/
+    |   `-- student.c
+    |-- hal/
+    |   `-- display_hal.c
+    `-- main.c
+\end{lstlisting}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Modul A: dlist (Datenstruktur)}
+% ------------------------------------------------------------------------------
+
+\subsubsection{Programmbeschreibung}
+TODO: Beschreibung der doppelt verketteten Liste (Structs \texttt{Node} und \texttt{List}, Funktionen \texttt{dlist\_create}, \texttt{dlist\_append}, \texttt{dlist\_traverse}, \texttt{dlist\_destroy}).
+
+\subsubsection{C-Code: \texttt{include/dlist/dlist.h}}
+\begin{lstlisting}[caption={C-Quelltext: dlist.h}]
+/* TODO: Code von dlist.h einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{dlist.h}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu dlist.h}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\subsubsection{C-Code: \texttt{src/dlist/dlist.c}}
+\begin{lstlisting}[caption={C-Quelltext: dlist.c}]
+/* TODO: Code von dlist.c einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{dlist.c}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu dlist.c}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Modul B: hal (Hardware Abstraction Layer)}
+% ------------------------------------------------------------------------------
+
+\subsubsection{Programmbeschreibung}
+TODO: Beschreibung des HAL (einziges Modul mit \texttt{printf}, Funktionen \texttt{display\_init}, \texttt{display\_draw\_header}, \texttt{display\_print\_line}, \texttt{display\_draw\_footer}).
+
+\subsubsection{C-Code: \texttt{include/hal/display\_hal.h}}
+\begin{lstlisting}[caption={C-Quelltext: display\_hal.h}]
+/* TODO: Code von display_hal.h einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{display\_hal.h}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu display\_hal.h}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\subsubsection{C-Code: \texttt{src/hal/display\_hal.c}}
+\begin{lstlisting}[caption={C-Quelltext: display\_hal.c}]
+/* TODO: Code von display_hal.c einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{display\_hal.c}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu display\_hal.c}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Modul C: student (Logik)}
+% ------------------------------------------------------------------------------
+
+\subsubsection{Programmbeschreibung}
+TODO: Beschreibung des Student-Moduls (Struct \texttt{Student} mit Name und Matrikelnummer, \texttt{student\_create} mit \texttt{malloc}, \texttt{student\_print\_callback} als Callback für die Liste).
+
+\subsubsection{C-Code: \texttt{include/student/student.h}}
+\begin{lstlisting}[caption={C-Quelltext: student.h}]
+/* TODO: Code von student.h einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{student.h}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu student.h}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\subsubsection{C-Code: \texttt{src/student/student.c}}
+\begin{lstlisting}[caption={C-Quelltext: student.c}]
+/* TODO: Code von student.c einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{student.c}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu student.c}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Modul D: main (Applikation)}
+% ------------------------------------------------------------------------------
+
+\subsubsection{Programmbeschreibung}
+TODO: Beschreibung des Hauptprogramms (HAL initialisieren, Liste erstellen, drei Studenten hinzufügen, Ausgabe mit \texttt{dlist\_traverse}, Speicher freigeben).
+
+\subsubsection{C-Code: \texttt{src/main.c}}
+\begin{lstlisting}[caption={C-Quelltext: main.c}]
+/* TODO: Code von main.c einfügen */
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{main.c}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu main.c}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Build-System (CMake)}
+% ------------------------------------------------------------------------------
+
+\subsubsection{Programmbeschreibung}
+TODO: Beschreibung der \texttt{CMakeLists.txt} (Include-Pfad, Quelldateien aus \texttt{src/} inkl. Unterordnern, Executable \texttt{stud\_verwaltung}).
+
+\subsubsection{Code: \texttt{CMakeLists.txt}}
+\begin{lstlisting}[style=cmake, caption={Quelltext: CMakeLists.txt}]
+# TODO: Inhalt der CMakeLists.txt einfügen
+\end{lstlisting}
+
+\subsubsection{Zeilenweise Erklärung: \texttt{CMakeLists.txt}}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.60\textwidth}@{}}
+  \caption{Zeilenweise Erklärung zu CMakeLists.txt}\\
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endfirsthead
+  \toprule
+  \textbf{Zeile} & \textbf{Erklärung} \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  \textbf{1:} {\small\texttt{TODO}} & TODO \\
+  \textbf{2:} {\small\texttt{TODO}} & TODO \\
+\end{longtable}
+
+\newpage
+
+% ------------------------------------------------------------------------------
+\subsection{Programmausgabe}
+% ------------------------------------------------------------------------------
+TODO: Ggf. kurzer Hinweis zum Build (z.\,B. \texttt{cmake} / \texttt{make} bzw. Build in CLion) und zum Aufruf von \texttt{stud\_verwaltung}.
+
+\begin{lstlisting}[style=ausgabe, caption={Ausgabe der Studentenverwaltung}]
+TODO: Konsolenausgabe des Programms einfügen
+\end{lstlisting}
+
+\end{document}
