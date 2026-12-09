@@ -1,12 +1,9 @@
 #ifndef DLIST_H
 #define DLIST_H
 
-/* Modul A: dlist - generische, doppelt verkettete Liste */
-
-/* Callback, der von dlist_traverse fuer jedes Element aufgerufen wird */
 typedef void (*callback_func)(void *data);
 
-/* Funktion zum Freigeben der Nutzdaten eines Elements */
+
 typedef void (*free_func)(void *data);
 
 typedef struct Node {

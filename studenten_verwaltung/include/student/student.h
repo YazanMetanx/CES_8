@@ -1,10 +1,7 @@
 #ifndef STUDENT_H
 #define STUDENT_H
 
-/* Modul C: student - Datenmodell und Ausgabe-Logik */
-
 typedef struct Student {
-    /* TODO: Felder festlegen (Name, Matrikelnummer) */
     char name[50];
     int matrikelnummer;
 } Student;
